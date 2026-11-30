@@ -165,4 +165,3 @@ MBA in Web Software Development
 🏆 **Microsoft MTA - Software Development Fundamentals**  
 🏆 **Scrum Fundamentals Certified (SFC™)**  
 🏆 **Oracle Cloud Infrastructure 2025 - DevOps Professional**  
-🏆 
