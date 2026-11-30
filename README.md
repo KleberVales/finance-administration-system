@@ -164,4 +164,3 @@ MBA in Web Software Development
 🏆 **Oracle Certified Associate: Java 7 Programmer**  
 🏆 **Microsoft MTA - Software Development Fundamentals**  
 🏆 **Scrum Fundamentals Certified (SFC™)**  
-🏆 **Oracle
