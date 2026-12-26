@@ -162,4 +162,4 @@ MBA in Web Software Development
 
 **Certifications**  
 🏆 **Oracle Certified Associate: Java 7 Programmer**  
-🏆 **Microsoft MTA - Software Devel
+🏆 **Microsoft MTA - Software Dev
