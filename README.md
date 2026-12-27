@@ -159,5 +159,3 @@ Run all tests:
 
 Bachelor's Degrees in Computer Science\
 MBA in Web Software Development 
-
-**Cer
