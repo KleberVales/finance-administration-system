@@ -157,5 +157,4 @@ Run all tests:
 
 | DevOps | Cloud | Generative AI | Methodologies | Architectures |
 
-Bachelor's Degrees in Computer Science\
-M
+Bachelor's Degrees in Computer Scienc
