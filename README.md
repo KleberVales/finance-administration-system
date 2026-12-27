@@ -161,4 +161,4 @@ Bachelor's Degrees in Computer Science\
 MBA in Web Software Development 
 
 **Certifications**  
-🏆 **Oracle Certified Associ
+🏆 **Oracle Certified Asso
