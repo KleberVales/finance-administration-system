@@ -158,4 +158,4 @@ Run all tests:
 | DevOps | Cloud | Generative AI | Methodologies | Architectures |
 
 Bachelor's Degrees in Computer Science\
-MBA in Web Software Developme
+MBA in Web Software Develop
